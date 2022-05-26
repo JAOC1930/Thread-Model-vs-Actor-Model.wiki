@@ -3,3 +3,5 @@ Los hilos son otra forma de crear la posibilidad de concurrencia de actividades;
 ### Actor Model
 EL actor model es un modelo conceptual para tratar con las computación concurrente.
 Un actor es la unidad primitiva de cálculo. La principal diferencia es que los actores están completamente aislados entre si y nunca compartirán memoria. El actor no puede se cambiado y este se mantendrá en privado.
+### Diferencias entre el Actor Model y el Thread Model
+1. Thread es un concepto de JVM, mientras que un Actor es una clase java normal que se ejecuta en la JVM y, por lo tanto, la pregunta no es tanto sobre Actor vs Thread, sino más sobre cómo Actor usa Threads.
